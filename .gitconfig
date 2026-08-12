@@ -1,0 +1,16 @@
+[alias]
+    # Git Flow simplificado (não requer git-flow-avh instalado)
+    flow-feature-start = !sh .gitflow/feature-start.sh
+    flow-feature-finish = !sh .gitflow/feature-finish.sh
+    flow-release-start = !sh .gitflow/release-start.sh
+    flow-release-finish = !sh .gitflow/release-finish.sh
+    flow-hotfix-start = !sh .gitflow/hotfix-start.sh
+    flow-hotfix-finish = !sh .gitflow/hotfix-finish.sh
+
+    # Atalhos rápidos
+    ff-start = !sh .gitflow/feature-start.sh
+    ff-finish = !sh .gitflow/feature-finish.sh
+    fr-start = !sh .gitflow/release-start.sh
+    fr-finish = !sh .gitflow/release-finish.sh
+    fh-start = !sh .gitflow/hotfix-start.sh
+    fh-finish = !sh .gitflow/hotfix-finish.sh
